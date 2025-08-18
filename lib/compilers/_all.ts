@@ -137,6 +137,7 @@ export {RGACompiler} from './rga.js';
 export {RubyCompiler} from './ruby.js';
 export {RustCompiler} from './rust.js';
 export {RustcCgGCCCompiler} from './rustc-cg-gcc.js';
+export {RustcCgNvvmCompiler} from './rustc-cg-nvvm.js';
 export {SailCompiler} from './sail.js';
 export {ScalaCompiler} from './scala.js';
 export {SdccCompiler} from './sdcc.js';
